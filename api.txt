@@ -1,0 +1,6 @@
+anime
+realistic
+flux-schnell
+flux-dev-fast
+flux-dev
+imagine-turbo
