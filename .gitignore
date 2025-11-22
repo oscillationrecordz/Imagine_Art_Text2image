@@ -19,4 +19,6 @@ Thumbs.db
 *.swp
 
 # Secrets
-secret_key.txt 
+secret_key.txt
+.env
+.env.local 

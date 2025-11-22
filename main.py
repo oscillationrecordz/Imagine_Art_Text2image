@@ -4,6 +4,7 @@ from pydantic import BaseModel
 from io import BytesIO
 import io
 import base64
+import os
 from fastapi.templating import Jinja2Templates
 from fastapi.middleware.cors import CORSMiddleware
 import requests
@@ -30,7 +31,10 @@ templates = Jinja2Templates(directory="templates")
 
 API_URL = "https://api.vyro.ai/v2/image/generations"
 
-SECRET_KEY = "vk-0kD3qQzZdDeq3KJSibsNIR3q2QN8aJl4yy8Pu5QDUneCy"  # Replace with your API secret key
+# Get API key from environment variable or use placeholder
+# Set your API key as an environment variable: export VYRO_API_KEY=your_key_here
+# Or create a .env file with: VYRO_API_KEY=your_key_here
+SECRET_KEY = os.getenv("VYRO_API_KEY", "YOUR_API_KEY_HERE")  # Replace with your API secret key
 
 class ImagePrompt(BaseModel):
     prompt: str
